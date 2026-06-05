@@ -2,6 +2,8 @@
 
 ## JavaScript Core Architecture Learning Program
 
+---------------------------------------------Second Update-------------------------------------------------
+
 ### Goal
 
 Understand JavaScript as a Programming Language before learning React, Node.js, AI Automation, Backend Systems, or Large Scale Architectures.
@@ -20,11 +22,11 @@ This internship focuses on:
 
 # Team
 
-Team Lead:
+## Team Lead
 
 * H. Sajid
 
-Interns:
+## Interns
 
 * AK. Shoikat
 * Ariyan Ratul
@@ -37,8 +39,9 @@ Most beginners learn syntax.
 
 This internship teaches architecture.
 
-Progression:
+### Progression
 
+```txt
 Data
 → Logic
 → Functions
@@ -49,8 +52,9 @@ Data
 → Asynchronous Runtime
 → Projects
 → Framework Readiness
+```
 
-Goal:
+### Goal
 
 Understand how JavaScript applications are built.
 
@@ -66,6 +70,7 @@ Each folder represents a learning level.
 
 Every level upgrades the developer's understanding.
 
+```txt
 Level 1  → Data
 
 Level 2  → Logic
@@ -85,6 +90,7 @@ Level 8  → Async Runtime
 Level 9  → Projects
 
 Level 10 → Framework Readiness
+```
 
 ---
 
@@ -97,14 +103,17 @@ For every topic:
 3. Create 2-3 variations
 4. Complete the mini task
 
-Never skip practice.
+### Important
 
 Reading alone does not count as learning.
+
+Practice is mandatory.
 
 ---
 
 # Learning Workflow
 
+```txt
 Topic
 ↓
 Read Concept
@@ -118,21 +127,43 @@ Create Own Example
 Complete Mini Task
 ↓
 Document Learning Notes
+```
 
 ---
 
 # Folder Structure
 
-(Existing folder structure remains unchanged)
+```txt
+javascript-practical-learning/
+│
+├── README.md
+├── index.html
+├── style.css
+├── script.js
+│
+├── 01-basics/
+├── 02-loops/
+├── 03-strings-numbers/
+├── 04-functions/
+├── 05-arrays/
+├── 06-objects/
+├── 07-scope-error-debugging/
+├── 08-dom/
+├── 09-events/
+├── 10-modern-js/
+├── 11-async-json-api/
+├── 12-browser-api/
+├── 13-mini-projects/
+└── 14-react-ready-practice/
+```
 
 ---
 
 # Learning Roadmap
 
-Phase 1
-JavaScript Foundation
+## Phase 1 - JavaScript Foundation
 
-Topics:
+### Topics
 
 * Home
 * Introduction
@@ -144,11 +175,11 @@ Topics:
 * Conditions
 * Loops
 
-Purpose:
+### Purpose
 
 Learn how data and logic work.
 
-Output Projects:
+### Output Projects
 
 * Calculator
 * Even/Odd Checker
@@ -157,10 +188,9 @@ Output Projects:
 
 ---
 
-Phase 2
-Data Handling
+## Phase 2 - Data Handling
 
-Topics:
+### Topics
 
 * Strings
 * Numbers
@@ -172,11 +202,11 @@ Topics:
 * Dates
 * Math
 
-Purpose:
+### Purpose
 
 Learn how applications store and manipulate data.
 
-Output Projects:
+### Output Projects
 
 * Product List
 * Student Result System
@@ -185,10 +215,9 @@ Output Projects:
 
 ---
 
-Phase 3
-Functions & Execution Context
+## Phase 3 - Functions & Execution Context
 
-Topics:
+### Topics
 
 * Functions
 * Scope
@@ -196,11 +225,11 @@ Topics:
 * Errors
 * Debugging
 
-Purpose:
+### Purpose
 
 Understand reusable logic and runtime behavior.
 
-Output Projects:
+### Output Projects
 
 * Calculator Functions
 * Validation Functions
@@ -209,10 +238,9 @@ Output Projects:
 
 ---
 
-Phase 4
-Browser Runtime
+## Phase 4 - Browser Runtime
 
-Topics:
+### Topics
 
 * DOM
 * Events
@@ -220,11 +248,11 @@ Topics:
 * Window Object
 * Browser APIs
 
-Purpose:
+### Purpose
 
 Learn how JavaScript controls web pages.
 
-Output Projects:
+### Output Projects
 
 * Counter App
 * Color Changer
@@ -233,10 +261,9 @@ Output Projects:
 
 ---
 
-Phase 5
-Modern JavaScript
+## Phase 5 - Modern JavaScript
 
-Topics:
+### Topics
 
 * ES6+
 * Arrow Functions
@@ -248,11 +275,11 @@ Topics:
 * Async/Await
 * Fetch API
 
-Purpose:
+### Purpose
 
 Prepare for modern frontend and backend development.
 
-Output Projects:
+### Output Projects
 
 * API User List
 * Product Filter
@@ -261,10 +288,9 @@ Output Projects:
 
 ---
 
-Phase 6
-Framework Readiness
+## Phase 6 - Framework Readiness
 
-Topics:
+### Topics
 
 * Array of Objects
 * Map Rendering
@@ -272,7 +298,7 @@ Topics:
 * Component Thinking
 * Data Flow
 
-Purpose:
+### Purpose
 
 Prepare for React development.
 
@@ -280,25 +306,24 @@ Prepare for React development.
 
 # Daily Internship Routine
 
-30 Minutes
-Reading
+| Activity       | Time       |
+| -------------- | ---------- |
+| Reading        | 30 Minutes |
+| Coding         | 60 Minutes |
+| Debugging      | 20 Minutes |
+| Learning Notes | 10 Minutes |
 
-60 Minutes
-Coding
+### Total
 
-20 Minutes
-Debugging
-
-10 Minutes
-Learning Notes
-
-Total:
+```txt
 120 Minutes Daily
+```
 
 ---
 
 # Topic Note Template
 
+```txt
 Topic:
 
 What I Learned:
@@ -310,6 +335,7 @@ Problems Faced:
 Solution:
 
 Real World Use Case:
+```
 
 ---
 
@@ -322,57 +348,38 @@ Real World Use Case:
 5. API User List
 6. LocalStorage Notes App
 
+### Rule
+
 All projects must be completed without copying solutions.
 
 ---
 
 # React Readiness Checklist
 
-Must Know:
+## Must Know
 
-✓ Variables
-
-✓ Data Types
-
-✓ Operators
-
-✓ Conditions
-
-✓ Loops
-
-✓ Functions
-
-✓ Arrays
-
-✓ Objects
-
-✓ Destructuring
-
-✓ Template Literals
-
-✓ Map
-
-✓ Filter
-
-✓ Find
-
-✓ Reduce
-
-✓ Events
-
-✓ DOM
-
-✓ Modules
-
-✓ JSON
-
-✓ Promise
-
-✓ Async/Await
-
-✓ Fetch API
-
-✓ LocalStorage
+* Variables
+* Data Types
+* Operators
+* Conditions
+* Loops
+* Functions
+* Arrays
+* Objects
+* Destructuring
+* Template Literals
+* Map
+* Filter
+* Find
+* Reduce
+* Events
+* DOM
+* Modules
+* JSON
+* Promise
+* Async/Await
+* Fetch API
+* LocalStorage
 
 ---
 
@@ -386,6 +393,8 @@ Before React, every intern should independently build:
 4. Product Filter
 5. API User List
 6. LocalStorage Notes App
+
+### Evaluation Rule
 
 If all six projects are completed successfully, the developer is considered React Ready.
 
@@ -406,11 +415,32 @@ After completing this internship, the developer should understand:
 * How modules organize applications
 * How projects are structured
 
-Final Progression:
+---
 
+# Final Progression
+
+```txt
 Language
 → Runtime
 → Application
 → Framework
 → Architecture
 → Real World Systems
+```
+
+---
+
+## Internship Completion Target
+
+A successful intern will be able to:
+
+* Build small JavaScript applications independently
+* Read and debug existing code
+* Work with APIs and asynchronous data
+* Organize code using modules
+* Understand browser runtime behavior
+* Prepare for React development
+* Build a strong foundation for Node.js, AI Automation, and large-scale software systems
+
+```
+```
